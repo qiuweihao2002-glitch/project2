@@ -1,0 +1,12 @@
+numpy>=1.21.0
+typing-extensions>=4.0.0
+
+[all]
+seal-python>=4.0.0
+openfhe-python>=1.0.0
+
+[openfhe]
+openfhe-python>=1.0.0
+
+[seal]
+seal-python>=4.0.0

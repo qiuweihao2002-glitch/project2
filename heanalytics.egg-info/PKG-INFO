@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: heanalytics
+Version: 1.0.0
+Summary: 本地同态加密数据分析库 - 支持SEAL和OpenFHE
+Author: Your Name
+Author-email: your.email@example.com
+Requires-Python: >=3.8
+Requires-Dist: numpy>=1.21.0
+Requires-Dist: typing-extensions>=4.0.0
+Provides-Extra: seal
+Requires-Dist: seal-python>=4.0.0; extra == "seal"
+Provides-Extra: openfhe
+Requires-Dist: openfhe-python>=1.0.0; extra == "openfhe"
+Provides-Extra: all
+Requires-Dist: seal-python>=4.0.0; extra == "all"
+Requires-Dist: openfhe-python>=1.0.0; extra == "all"
+Dynamic: author
+Dynamic: author-email
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
